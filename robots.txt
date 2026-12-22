@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://akshay-tambe.vercel.app/sitemap.xml
