@@ -27,6 +27,8 @@ h1 { font-size: clamp(2.1rem, 5vw, 3.5rem); line-height: 1.08; font-weight: 700;
 h2 { font-size: clamp(1.5rem, 2.8vw, 2rem); line-height: 1.2; font-weight: 700; letter-spacing: -.015em; margin-bottom: 24px; }
 h3 { font-size: 1.0625rem; line-height: 1.4; font-weight: 600; }
 p + p { margin-top: 16px; }
+h1, h2, h3 { text-wrap: balance; }
+p, dd, figcaption { text-wrap: pretty; }
 
 /* top bar */
 .nav-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 32px; padding-top: 16px; padding-bottom: 16px; }
@@ -42,6 +44,7 @@ p + p { margin-top: 16px; }
 .actions a { padding: 10px 0; }
 .actions .btn { background: var(--green); color: #fff; font-weight: 600; text-decoration: none; padding: 12px 24px; border-radius: 4px; }
 .actions .btn:hover { background: #0a402b; }
+.actions .btn:active { background: #072e1f; }
 .portrait { width: 100%; }
 
 /* work */
@@ -52,6 +55,7 @@ p + p { margin-top: 16px; }
 .case { padding-bottom: 96px; }
 .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
 .lead-case p, .cols p { max-width: 38rem; }
+.links a { display: inline-block; padding: 9px 0; }
 .stack { color: var(--soft); font-size: .9375rem; }
 figcaption, .figcaption { margin-top: 12px; color: var(--soft); font-size: .9375rem; line-height: 1.5; }
 
@@ -77,7 +81,11 @@ td { vertical-align: top; padding: 12px 12px 12px 0; border-bottom: 1px solid va
 .timeline li + li { margin-top: 24px; }
 .timeline .when { color: var(--soft); }
 .timeline p { max-width: 42rem; }
+.timeline p + p { margin-top: 4px; }
+.employer { color: var(--soft); }
+.history-intro { margin: -12px 0 28px; }
 .edu { margin-top: 40px; }
+.roles { max-width: 38rem; }
 
 /* contact */
 .contact { background: var(--ink); color: #fff; padding: 72px 0; }

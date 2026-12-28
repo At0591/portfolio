@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Akshay Tambe, AI solutions engineer in Mumbai</title>
+  <title>Akshay Tambe, AI Solutions Engineer in Mumbai</title>
   <meta name="description" content="I run a biryani kitchen in Mumbai and built the AI that answers its customers. Before that, 10 years in sales, customer service and operations in Mumbai and Dublin.">
-  <meta property="og:title" content="Akshay Tambe, AI solutions engineer">
+  <meta property="og:title" content="Akshay Tambe, AI Solutions Engineer">
   <meta property="og:description" content="I run a biryani kitchen in Mumbai and built the AI that answers its customers.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://akshay-tambe.vercel.app/">
@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261222">
+  <link rel="stylesheet" href="style.css?v=20261228">
 </head>
 <body>
 
@@ -43,7 +43,8 @@
   <section class="hero wrap">
     <div>
       <h1>I run a biryani kitchen in Mumbai and built the AI that answers its customers</h1>
-      <p class="lede">Before I started building with AI, I spent 10 years in sales, customer service and operations in Mumbai and Dublin. I am looking for a role as an AI solutions engineer or forward deployed engineer, in Mumbai or remote. Moving to Dublin or Dubai is also an option.</p>
+      <p class="lede">I've led a team of 8, looked after more than 60 client accounts and sold home insurance and loans at a bank in Dublin. Now I build AI tools as well. I want a job that uses both: sit with customers, work out what they need and build it.</p>
+      <p class="roles">I'm looking for AI Solutions Engineer, Deployment Strategist and pre-sales roles in Mumbai, Dublin or Dubai, or remote.</p>
       <p class="actions">
         <a class="btn" href="mailto:akshaytambe5@outlook.com">Email me</a>
         <a href="https://www.dumbiryanirasoi.in/#ask">Try the assistant</a>
@@ -56,52 +57,52 @@
   <section id="work" class="wrap">
 
     <article class="lead-case">
-      <h2>The menu assistant at Dum Biryani Rasoi</h2>
+      <h2>Tell it what you want to eat, and it prices your order</h2>
       <figure>
         <img src="assets/dbr-assistant-chat.jpg" alt="The menu assistant pricing an order for 2 half chicken biryanis and 1 raita at 288 rupees, with a button to send the order on WhatsApp" loading="lazy" width="388" height="594">
         <figcaption>A live reply on 20 November 2026.</figcaption>
       </figure>
       <div class="lead-text">
-        <p>Dum Biryani Rasoi is my delivery kitchen in Andheri West. It has taken 13,325 orders since October 2025. The assistant on its website knows all 79 dishes. Tell it what you want, and it adds up the bill and opens WhatsApp with your order typed out. The kitchen gets the order without a delivery app in between.</p>
-        <p>A language model can get a price wrong, so code checks every dish and amount against the menu before the customer sees the reply. If a price is wrong, the model gets one chance to rewrite it. If it fails again, the customer is sent to the kitchen on WhatsApp. Code also works out the total and builds the WhatsApp link.</p>
-        <p>I started with a vector search index in Python and a webhook in n8n. Then I counted. The whole menu fits in about 6,200 tokens, so on the website I put all of it in the prompt and dropped the search.</p>
-        <p>I test it with 29 questions about prices, portions, delivery areas, allergies and dishes we do not make. One question tries to trick it with a prompt injection. It passes all 29 on the live site, and half the replies arrive within 1.9 seconds. It does not store customer messages.</p>
+        <p>Dum Biryani Rasoi is my delivery kitchen in Andheri West. Ask the assistant on its website what a dish costs or whether we deliver to you. When you're ready, it adds up the bill and opens WhatsApp with your order typed out. All you do is press send.</p>
+        <p>AI can get a price wrong, so every price is checked against the menu before the reply goes out. If it still isn't right after a second try, you're sent to the kitchen on WhatsApp instead.</p>
+        <p>My first test was too easy on it. In December, I found out it had said yes to a test question about ordering at 5 pm, when we're closed. My test had marked that as correct. I fixed both. It now passes all 29 questions, including one that tries to trick it.</p>
+        <p>I built the website and the assistant with an AI coding agent. The first Python version, the tests and the mistakes they found are all on GitHub.</p>
         <p class="stack">Next.js, TypeScript, Claude Haiku 5.5, FAISS, FastAPI, n8n</p>
         <p class="links"><a href="https://www.dumbiryanirasoi.in/#ask">Order something at dumbiryanirasoi.in</a><br><a href="https://github.com/At0591/ai-portfolio/tree/main/02-dbr-menu-assistant">Python version on GitHub</a></p>
       </div>
     </article>
 
     <article class="case">
-      <h2>The day an image model added mountains to a hotel</h2>
+      <h2>Catching the photo edits a hotel guest would complain about</h2>
       <div class="cols">
         <div>
-          <p>I co-founded <a href="https://www.pixelpolish.art/">PixelPolish</a> to edit listing photos for small hotels and rentals. I wanted to show each hotel an edited version of one of its own photos, so I built a tool to do that.</p>
-          <p>GPT Image 2 redrew entire scenes. Gemini turned a pink floor grey and put mountains outside a window. A guest who booked from that photo would have a fair complaint.</p>
-          <p>My checks caught both. One compares the outlines in the 2 photos. In the other, a vision model lists whatever was added, removed or recoloured, and code decides whether the photo passes. I now use a plain OpenCV edit that fixes the light and cannot invent anything.</p>
-          <p>I ran it on 25 businesses in Asheville, North Carolina for $0.012 in total. Those samples have not gone out yet.</p>
+          <p>I co-founded <a href="https://www.pixelpolish.art/">PixelPolish</a> to edit listing photos for small hotels and rentals. I wanted to show each hotel one of its own photos, already edited, before asking for anything.</p>
+          <p>Two AI models changed the rooms instead. GPT Image&nbsp;2 moved the furniture, and Gemini turned a pink floor grey. If you booked a room from a photo like that, you'd have a fair complaint when you arrived.</p>
+          <p>So every edit is now compared with the original, and anything that changes the room is thrown out. I also switched to a simpler edit that only fixes the light and colour. It can't add a thing.</p>
+          <p>I tried it on 25 places to stay in Asheville, North Carolina. It edited 12 photos, and 6 were good enough to use. I haven't sent them to anyone yet. The run cost less than 2 US cents.</p>
           <p class="stack">Python, OpenCV, OpenStreetMap, Gemini, GPT Image 2, pytest</p>
         </div>
         <figure>
           <table>
-              <thead><tr><th scope="col">Edit method</th><th scope="col">Edge similarity</th><th scope="col">Result</th></tr></thead>
+              <thead><tr><th scope="col">Edit</th><th scope="col">What it did to the photo</th><th scope="col">Decision</th></tr></thead>
               <tbody>
-                <tr><td>GPT Image 2</td><td>0.13 to 0.39</td><td>Rejected: scene redrawn</td></tr>
-                <tr><td>Gemini</td><td>0.86</td><td>Rejected: floor colour changed</td></tr>
-                <tr><td>Rule-based (OpenCV)</td><td>0.94 to 0.99</td><td>Passed: room unchanged</td></tr>
+                <tr><td>GPT Image 2</td><td>Redrew the scene</td><td>Dropped</td></tr>
+                <tr><td>Gemini</td><td>Changed a floor's colour</td><td>Dropped</td></tr>
+                <tr><td>Light and colour only</td><td>Left the room as it was</td><td>Kept</td></tr>
               </tbody>
             </table>
-          <figcaption>Test run on 20 November 2026. A score near 1.0 means the outlines did not move.</figcaption>
+          <figcaption>From my tests in November 2026.</figcaption>
         </figure>
       </div>
     </article>
 
     <article class="case">
-      <h2>A sales agent that knows when to skip a lead</h2>
+      <h2>A sales agent that skips a lead when it isn't sure</h2>
       <div class="cols">
         <div>
-          <p>This agent reads a prospect's website, searches for them and writes a short draft from what it found. Each one takes about 10 seconds and costs about $0.002.</p>
-          <p>Sometimes a search turns up a different business with a similar name. The agent then skips the lead. In one test run it dropped 1 hotel out of 3 for that reason.</p>
-          <p>Code checks each draft for length, hype and copied wording. It also checks that the email uses something from the research on that business. A draft that fails is rewritten once. I gave 4 models the same research, and Claude Haiku 5.5 wrote the most specific emails.</p>
+          <p>Give it a business. It reads their website, looks them up and drafts a short email using what it found, in about 10 seconds. I check each draft before anything is sent.</p>
+          <p>Sometimes a search turns up a different business with a similar name. An email about the wrong hotel does more harm than no email, so it skips that lead. In one test it dropped 1 hotel out of 3.</p>
+          <p>Each draft is also checked for hype and copied lines. If it fails, it gets one rewrite.</p>
           <p class="stack">Python, Pydantic, OpenRouter, BeautifulSoup</p>
           <p class="links"><a href="https://github.com/At0591/ai-portfolio/tree/main/01-ai-sales-agent">Code on GitHub</a></p>
         </div>
@@ -123,31 +124,32 @@
     </article>
 
     <div class="more">
-      <h2>Smaller things I have built</h2>
+      <h2>Smaller projects</h2>
       <dl>
-        <div><dt>Bringing regulars back</dt><dd>A script that reads the kitchen's billing export and sorts 1,503 customers by when they last ordered. It drafts a WhatsApp message that names each person's usual dish. Everything runs on my own computer, so no customer's name or number goes to an AI. No results yet.</dd></div>
-        <div><dt><a href="https://github.com/At0591/morning-ritual">KindRise</a></dt><dd>An Android alarm for people who oversleep, now in testing. Vivo and iQOO phones freeze ordinary alarms to save battery, so I wrote a Kotlin module that still rings with the app closed. The rest is React Native, with 69 automated tests.</dd></div>
-        <div><dt><a href="https://github.com/At0591/ai-portfolio/tree/main/03-writing-checks">Writing checks</a></dt><dd>A grammar and style checker for my websites. I planted 30 mistakes to see what it would miss. The rules caught 27. With a language model as a second reader, it caught 29 in one run and all 30 in the next.</dd></div>
+        <div><dt>Bringing regulars back</dt><dd>Sorts my kitchen's 1,503 customers by when they last ordered, then drafts a WhatsApp message that mentions each person's usual dish. It all runs on my own computer, so nobody's name or number goes to an AI. No results yet.</dd></div>
+        <div><dt><a href="https://github.com/At0591/morning-ritual">KindRise</a></dt><dd>An Android alarm for people who oversleep, now in testing. Vivo and iQOO phones freeze ordinary alarms to save battery, so I wrote one that still rings with the app closed. It's built in React Native and Kotlin.</dd></div>
+        <div><dt><a href="https://github.com/At0591/ai-portfolio/tree/main/03-writing-checks">Writing checks</a></dt><dd>Catches grammar slips and stiff writing before I publish. I hid 30 mistakes to test it, and it caught 27.</dd></div>
       </dl>
     </div>
   </section>
 
   <section id="background" class="background wrap">
     <h2>Work history</h2>
+    <p class="history-intro">10 years in sales, customer service and operations, in Mumbai and Dublin.</p>
     <ol class="timeline">
-        <li><span class="when">2025 to now</span><div><h3>Owner and lead developer, Dum Biryani Rasoi</h3><p>I run the operations, money and customer service, and built the website and the assistant.</p></div></li>
-        <li><span class="when">2023 to 2025</span><div><h3>Operations manager, Lushvibes</h3><p>Moved the business from consumer to B2B sales and cut marketing spend by 30%. Brought in a CRM to track customer queries.</p></div></li>
-        <li><span class="when">2022 to 2023</span><div><h3>Customer service advisor, Permanent TSB, Dublin</h3><p>Advised more than 30 walk-in customers a day and sold home insurance and loans, meeting my sales targets.</p></div></li>
-        <li><span class="when">2021 to 2022</span><div><h3>Data processor, Health Service Executive, Dublin</h3><p>Processed high volumes of patient data for COVID-19 contact tracing under data-protection rules. Worked with a team of 18 and more than 4 test centres and labs.</p></div></li>
-        <li><span class="when">2016 to 2019</span><div><h3>Sales and marketing manager, Kanak Digifex, Mumbai</h3><p>Led a team of 8 and managed more than 60 accounts. Kept renewals at about 70% and customer satisfaction at 90% or higher.</p></div></li>
-        <li><span class="when">2010 to 2013</span><div><h3>Business development executive, Welcome Support Services, Mumbai</h3><p>Beat sales targets by 20% and cut customer complaints by 25%.</p></div></li>
+        <li><span class="when">2025 to now</span><div><h3>Owner and Lead Developer</h3><p class="employer">Dum Biryani Rasoi</p><p>I run the kitchen, look after the money and the customers, and built the website and the assistant.</p></div></li>
+        <li><span class="when">2023 to 2025</span><div><h3>Operations Manager</h3><p class="employer">Lushvibes</p><p>Moved the business from consumer to B2B sales, cut marketing spend by 30% and brought in a CRM.</p></div></li>
+        <li><span class="when">2022 to 2023</span><div><h3>Customer Service Advisor</h3><p class="employer">Permanent TSB, Dublin</p><p>Spoke to more than 30 walk-in customers a day, sold home insurance and loans, and met my sales targets.</p></div></li>
+        <li><span class="when">2021 to 2022</span><div><h3>Data Processor</h3><p class="employer">Health Service Executive, Dublin</p><p>Handled large volumes of COVID-19 contact-tracing data under data-protection rules. Worked with a team of 18 and more than 4 test centres and labs.</p></div></li>
+        <li><span class="when">2016 to 2019</span><div><h3>Sales and Marketing Manager</h3><p class="employer">Kanak Digifex, Mumbai</p><p>Led a team of 8 and managed more than 60 accounts. Kept renewals at about 70% and customer satisfaction at 90% or higher.</p></div></li>
+        <li><span class="when">2010 to 2013</span><div><h3>Business Development Executive</h3><p class="employer">Welcome Support Services, Mumbai</p><p>Beat sales targets by 20% and cut customer complaints by 25%.</p></div></li>
       </ol>
     <p class="edu">MSc International Business Management, National College of Ireland, 2021<br>BCA (Computer Science), Atharva Institute of Information Technology, 2016</p>
   </section>
 
   <section id="contact" class="contact">
     <div class="wrap">
-      <h2>If you are hiring, email me</h2>
+      <h2>If you're hiring, email me</h2>
       <p><a class="big" href="mailto:akshaytambe5@outlook.com">akshaytambe5@outlook.com</a></p>
       <p><a href="assets/Akshay-Tambe-CV.pdf" download>Download my CV</a> <a href="https://www.linkedin.com/in/akshay-tambe">LinkedIn</a> <a href="https://github.com/At0591">GitHub</a></p>
     </div>
