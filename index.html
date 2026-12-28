@@ -63,7 +63,7 @@
       </figure>
       <div class="lead-text">
         <p>Dum Biryani Rasoi is my delivery kitchen in Andheri West. It has taken 13,325 orders since October 2025. The assistant on its website knows all 79 dishes. Tell it what you want, and it adds up the bill and opens WhatsApp with your order typed out. The kitchen gets the order without a delivery app in between.</p>
-        <p>A language model can get a price wrong, so mine never sets one. It writes the reply. Code then checks each dish and amount against the menu, works out the total and builds the WhatsApp link.</p>
+        <p>A language model can get a price wrong, so code checks every dish and amount against the menu before the customer sees the reply. If a price is wrong, the model gets one chance to rewrite it. If it fails again, the customer is sent to the kitchen on WhatsApp. Code also works out the total and builds the WhatsApp link.</p>
         <p>I started with a vector search index in Python and a webhook in n8n. Then I counted. The whole menu fits in about 6,200 tokens, so on the website I put all of it in the prompt and dropped the search.</p>
         <p>I test it with 29 questions about prices, portions, delivery areas, allergies and dishes we do not make. One question tries to trick it with a prompt injection. It passes all 29 on the live site, and half the replies arrive within 1.9 seconds. It does not store customer messages.</p>
         <p class="stack">Next.js, TypeScript, Claude Haiku 5.5, FAISS, FastAPI, n8n</p>
@@ -101,7 +101,7 @@
         <div>
           <p>This agent reads a prospect's website, searches for them and writes a short draft from what it found. Each one takes about 10 seconds and costs about $0.002.</p>
           <p>Sometimes a search turns up a different business with a similar name. The agent then skips the lead. In one test run it dropped 1 hotel out of 3 for that reason.</p>
-          <p>Code checks each draft for length, hype, invented detail and copied wording. A draft that fails is rewritten once. I gave 4 models the same research, and Claude Haiku 5.5 wrote the most specific emails.</p>
+          <p>Code checks each draft for length, hype and copied wording. It also checks that the email uses something from the research on that business. A draft that fails is rewritten once. I gave 4 models the same research, and Claude Haiku 5.5 wrote the most specific emails.</p>
           <p class="stack">Python, Pydantic, OpenRouter, BeautifulSoup</p>
           <p class="links"><a href="https://github.com/At0591/ai-portfolio/tree/main/01-ai-sales-agent">Code on GitHub</a></p>
         </div>
