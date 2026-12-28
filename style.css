@@ -83,7 +83,6 @@ td { vertical-align: top; padding: 12px 12px 12px 0; border-bottom: 1px solid va
 .timeline p { max-width: 42rem; }
 .timeline p + p { margin-top: 4px; }
 .employer { color: var(--soft); }
-.history-intro { margin: -12px 0 28px; }
 .edu { margin-top: 40px; }
 .roles { max-width: 38rem; }
 
